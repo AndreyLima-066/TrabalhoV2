@@ -1,5 +1,9 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+
+    int[] lista = {1, 2, 3, 4, 5};
+    Somador somador = new Somador(lista);
+        System.out.println("Soma: " + somador.CalcularSoma());
+
     }
 }
